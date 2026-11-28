@@ -1,0 +1,26 @@
+/* Deliberately one small stylesheet with no build step: these two pages exist
+   to satisfy two App Store fields and to be readable, nothing more. */
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0 20px 80px;
+  background: #0b0b10; color: #d7dae6;
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+.wrap { max-width: 680px; margin: 0 auto; }
+header { padding: 56px 0 8px; }
+.mark { font-size: 34px; font-weight: 900; font-style: italic; letter-spacing: 2px; color: #fff3e6; margin: 0; }
+.mark span { color: #ff5a3b; }
+.kicker { color: #6f7488; font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; margin: 6px 0 0; }
+h1 { font-size: 26px; margin: 36px 0 4px; color: #f2f2f6; }
+h2 { font-size: 17px; margin: 32px 0 6px; color: #ff7a5e; }
+.updated { color: #6f7488; font-size: 13px; margin: 0 0 8px; }
+a { color: #ff9a4d; }
+ul { padding-left: 20px; }
+li { margin: 6px 0; }
+.note {
+  border-left: 3px solid #2a2a38; padding: 2px 0 2px 14px;
+  color: #a7adc0; margin: 18px 0;
+}
+.fill { background: #3a2a12; border: 1px solid #6b4f1f; color: #ffd24d; padding: 1px 6px; border-radius: 4px; font-size: 14px; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid #1d1d28; color: #5c6176; font-size: 13px; }
