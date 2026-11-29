@@ -80,6 +80,10 @@ days.</p>
 crash-reporting service. It holds the technical details of the error, your
 device model and iOS version, and the app version. Roost strips out your
 account, race state and room codes before the report leaves your phone.</p>
+<p>Sentry also works out roughly where the report came from — a city and
+country, from the internet connection it arrived on. The app never asks for
+your location and never sends it; nothing more exact than that is recorded,
+and it is deleted with the report.</p>
 <p>Settings also has a button that sends one of these reports on purpose,
 with a short description you can type. <strong>Whatever you type is sent with
 it</strong>, so please leave anything private out of that box. Sending it is
@@ -90,7 +94,10 @@ already see here.</p>
 <ul>
   <li>No advertising identifiers, and no ads.</li>
   <li>No tracking across other companies' apps or websites.</li>
-  <li>No location, contacts, photos, microphone or camera access.</li>
+  <li>No location, contacts, photos, microphone or camera access — the app
+      never asks for any of those permissions. (A crash report carries the
+      rough area it was sent from, as above; that comes from the connection,
+      not from your phone.)</li>
   <li>No payment details. The app does not sell anything, and there is
       nothing to buy inside it.</li>
   <li>Nothing is sold or shared with data brokers, ever.</li>
